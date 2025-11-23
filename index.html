@@ -8,11 +8,19 @@
 </head>
 <body>
     <div class="container">
-        <h1>Cyber Security Riddle</h1>
+        <h1>Abstract System</h1>
         <p>Find the hidden binary code and convert it to reveal the secret message.</p>
+        <button onclick="showChallenge()">Show Challenge</button>
         <input type="text" id="binaryInput" placeholder="Enter binary code here">
         <button onclick="checkCode()">Submit</button>
         <p id="message"></p>
+    </div>
+    <div id="challenge" class="hidden">
+        <div class="challenge-content">
+            <span class="close-button" onclick="hideChallenge()">&times;</span>
+            <h2 id="challenge-title"></h2>
+            <img id="challenge-image" src="https://img.freepik.com/free-photo/glowing-lines-human-heart-3d-rendering-black-background-generative-ai_1258-151241.jpg" alt="Abstract Image">
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
