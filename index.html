@@ -11,9 +11,15 @@
         <h1>Cyber Security Riddle</h1>
         <p>Find the hidden binary code and convert it to reveal the secret message.</p>
         <input type="text" id="binaryInput" placeholder="Enter binary code here">
-        <button onclick="checkCode()">Submit</button>
+        <button id="submitButton">Submit</button>
         <p id="message"></p>
     </div>
+
+    <div id="imageModal" class="modal">
+        <span class="close-button">&times;</span>
+        <img class="modal-content" id="modalImage" src="https://i.ibb.co/6n2zV62/binary-code.jpg" title="kode biner">
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
